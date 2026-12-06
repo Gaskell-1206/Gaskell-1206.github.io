@@ -168,3 +168,9 @@ a:hover, a:focus-visible { color: var(--blue-dark); text-decoration: underline; 
 .news-photos { grid-column: 2; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 10px; max-width: 640px; }
 .news-photos img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
 @media (max-width: 600px) { .news-photos { grid-column: 1 / -1; } }
+.news-tag { display: inline-block; margin-right: 6px; padding: 1px 8px; border-radius: 999px; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.02em; vertical-align: 1px; }
+.tag-journal { background: #e6f4fd; color: #0067a8; }
+.tag-conference { background: #fbe6f2; color: #a8086b; }
+.tag-preprint { background: #ecebf7; color: #221f72; }
+.tag-award { background: #fff3d6; color: #8a5a00; }
+.tag-career { background: #e9f2ec; color: #2f6b45; }
