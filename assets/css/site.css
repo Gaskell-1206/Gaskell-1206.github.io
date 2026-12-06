@@ -165,5 +165,6 @@ a:hover, a:focus-visible { color: var(--blue-dark); text-decoration: underline; 
   .news-feed { padding-inline: 22px; }
   .footer { flex-direction: column; }
 }
-.news-photo { grid-column: 2; margin: 10px 0 0; }
-.news-photo img { display: block; width: 100%; max-width: 300px; height: auto; border-radius: 6px; }
+.news-photos { grid-column: 2; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 10px; max-width: 640px; }
+.news-photos img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
+@media (max-width: 600px) { .news-photos { grid-column: 1 / -1; } }
