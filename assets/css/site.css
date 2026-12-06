@@ -165,3 +165,5 @@ a:hover, a:focus-visible { color: var(--blue-dark); text-decoration: underline; 
   .news-feed { padding-inline: 22px; }
   .footer { flex-direction: column; }
 }
+.news-photo { grid-column: 2; margin: 10px 0 0; }
+.news-photo img { display: block; width: 100%; max-width: 300px; height: auto; border-radius: 6px; }
